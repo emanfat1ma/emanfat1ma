@@ -1,4 +1,4 @@
-# hey, i'm Eman 👋
+# hey, i'm eman 👋
 
 cs student @ NUST | ai & backend engineering | building practical AI applications
 
@@ -9,11 +9,11 @@ python | java | c++ | fastapi | flask | langchain | langgraph | mcp | ollama | c
 
 ## what i'm up to
 
-🔭 currently building: AI agents, RAG systems, and backend AI applications
+- 🔭 currently building: AI agents, RAG systems, and backend AI applications
 
-🌱 learning: MCP, LangGraph, distributed AI systems, and modern backend engineering
+- 🌱 learning: MCP, LangGraph, distributed AI systems, and modern backend engineering
 
-💼 interests:
-Backend Engineering • AI/ML • LLMs • RAG • Agentic AI • APIs
+- 💼 interests: Backend Engineering • AI/ML • LLMs • RAG • Agentic AI • APIs
 
-📫 reach me: [linkedin](https://www.linkedin.com/in/eman-fatima-251730371/) | [email](https://nameemanfatima@gmail.com)
+- 📫 reach me: [linkedin](https://www.linkedin.com/in/eman-fatima-251730371/) | [email](https://nameemanfatima@gmail.com)
+
