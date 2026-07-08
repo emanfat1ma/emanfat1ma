@@ -1,16 +1,19 @@
-## Hi there 👋
+# hey, i'm Eman 👋
 
-<!--
-**emanfat1ma/emanfat1ma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+cs student @ NUST | ai & backend engineering | building practical AI applications
 
-Here are some ideas to get you started:
+💻 skills / tech stack:
+python | java | c++ | fastapi | flask | langchain | langgraph | mcp | ollama | chromadb | mysql | sql | react | node.js | git | docker 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+──────────────────────────────
+
+## what i'm up to
+
+🔭 currently building: AI agents, RAG systems, and backend AI applications
+
+🌱 learning: MCP, LangGraph, distributed AI systems, and modern backend engineering
+
+💼 interests:
+Backend Engineering • AI/ML • LLMs • RAG • Agentic AI • APIs
+
+📫 reach me: [linkedin](https://www.linkedin.com/in/eman-fatima-251730371/) | [email](https://nameemanfatima@gmail.com)
